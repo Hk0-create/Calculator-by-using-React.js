@@ -1,0 +1,13 @@
+body{
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+.calculator{
+  border: 2px solid black;
+  width: 200px;
+  border-radius: 2px;
+}
+
+
+
